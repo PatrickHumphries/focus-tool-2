@@ -1,0 +1,656 @@
+{
+  "$comment": "Pose anchors in scene pixels. `base` is the skeleton; each frame overrides parts of it. Shared anchors: neck (head attaches here), shoulder, hip (seat), elbows/hands, knees/feet. headRot 90 rotates the head clockwise so the face points up when lying down.",
+  "type": {
+    "label": "Type",
+    "place": "desk",
+    "screen": "code",
+    "footDir": "forward",
+    "headRot": 0,
+    "bounds": {
+      "x": 76,
+      "y": 104,
+      "w": 96,
+      "h": 112
+    },
+    "base": {
+      "neck": [
+        128,
+        147
+      ],
+      "hip": [
+        134,
+        174
+      ],
+      "shoulder": [
+        127,
+        151
+      ],
+      "armFar": {
+        "elbow": [
+          123,
+          163
+        ],
+        "hand": [
+          97,
+          158
+        ]
+      },
+      "armNear": {
+        "elbow": [
+          121,
+          164
+        ],
+        "hand": [
+          103,
+          158
+        ]
+      },
+      "legFar": {
+        "knee": [
+          112,
+          171
+        ],
+        "foot": [
+          107,
+          206
+        ]
+      },
+      "legNear": {
+        "knee": [
+          110,
+          172
+        ],
+        "foot": [
+          103,
+          207
+        ]
+      },
+      "headOffset": [
+        0,
+        0
+      ],
+      "prop": {
+        "kind": "keyboard",
+        "x": 84,
+        "y": 156
+      }
+    },
+    "frames": [
+      {
+        "dur": 130,
+        "armNear": {
+          "hand": [
+            103,
+            159
+          ]
+        },
+        "armFar": {
+          "hand": [
+            97,
+            157
+          ]
+        }
+      },
+      {
+        "dur": 130,
+        "armNear": {
+          "hand": [
+            104,
+            157
+          ]
+        },
+        "armFar": {
+          "hand": [
+            96,
+            159
+          ]
+        }
+      },
+      {
+        "dur": 130,
+        "armNear": {
+          "hand": [
+            102,
+            158
+          ]
+        },
+        "armFar": {
+          "hand": [
+            98,
+            157
+          ]
+        }
+      },
+      {
+        "dur": 130,
+        "armNear": {
+          "hand": [
+            103,
+            157
+          ]
+        },
+        "armFar": {
+          "hand": [
+            97,
+            159
+          ]
+        }
+      },
+      {
+        "dur": 260,
+        "armNear": {
+          "hand": [
+            103,
+            158
+          ]
+        },
+        "armFar": {
+          "hand": [
+            97,
+            158
+          ]
+        }
+      },
+      {
+        "dur": 130,
+        "armNear": {
+          "hand": [
+            104,
+            159
+          ]
+        },
+        "armFar": {
+          "hand": [
+            98,
+            157
+          ]
+        }
+      }
+    ]
+  },
+  "write": {
+    "label": "Write",
+    "place": "desk",
+    "screen": "wallpaper",
+    "footDir": "forward",
+    "headRot": 0,
+    "bounds": {
+      "x": 76,
+      "y": 104,
+      "w": 96,
+      "h": 112
+    },
+    "base": {
+      "neck": [
+        124,
+        149
+      ],
+      "hip": [
+        134,
+        174
+      ],
+      "shoulder": [
+        123,
+        153
+      ],
+      "armFar": {
+        "elbow": [
+          114,
+          164
+        ],
+        "hand": [
+          91,
+          158
+        ]
+      },
+      "armNear": {
+        "elbow": [
+          116,
+          165
+        ],
+        "hand": [
+          102,
+          158
+        ]
+      },
+      "legFar": {
+        "knee": [
+          112,
+          171
+        ],
+        "foot": [
+          107,
+          206
+        ]
+      },
+      "legNear": {
+        "knee": [
+          110,
+          172
+        ],
+        "foot": [
+          103,
+          207
+        ]
+      },
+      "headOffset": [
+        -1,
+        2
+      ],
+      "prop": {
+        "kind": "notebook",
+        "x": 86,
+        "y": 155,
+        "ink": 0
+      }
+    },
+    "frames": [
+      {
+        "dur": 240,
+        "armNear": {
+          "hand": [
+            103,
+            158
+          ]
+        },
+        "prop": {
+          "ink": 0
+        }
+      },
+      {
+        "dur": 240,
+        "armNear": {
+          "hand": [
+            101,
+            157
+          ]
+        },
+        "prop": {
+          "ink": 1
+        }
+      },
+      {
+        "dur": 240,
+        "armNear": {
+          "hand": [
+            99,
+            158
+          ]
+        },
+        "prop": {
+          "ink": 2
+        }
+      },
+      {
+        "dur": 240,
+        "armNear": {
+          "hand": [
+            97,
+            157
+          ]
+        },
+        "prop": {
+          "ink": 3
+        }
+      },
+      {
+        "dur": 240,
+        "armNear": {
+          "hand": [
+            95,
+            158
+          ]
+        },
+        "prop": {
+          "ink": 4
+        }
+      },
+      {
+        "dur": 360,
+        "armNear": {
+          "hand": [
+            100,
+            157
+          ]
+        },
+        "prop": {
+          "ink": 5
+        }
+      },
+      {
+        "dur": 240,
+        "armNear": {
+          "hand": [
+            103,
+            158
+          ]
+        },
+        "prop": {
+          "ink": 5
+        }
+      }
+    ]
+  },
+  "read": {
+    "label": "Read",
+    "place": "desk",
+    "screen": "wallpaper",
+    "footDir": "forward",
+    "headRot": 0,
+    "bounds": {
+      "x": 76,
+      "y": 104,
+      "w": 96,
+      "h": 112
+    },
+    "base": {
+      "neck": [
+        137,
+        147
+      ],
+      "hip": [
+        136,
+        174
+      ],
+      "shoulder": [
+        135,
+        151
+      ],
+      "armFar": {
+        "elbow": [
+          130,
+          165
+        ],
+        "hand": [
+          116,
+          152
+        ]
+      },
+      "armNear": {
+        "elbow": [
+          129,
+          166
+        ],
+        "hand": [
+          121,
+          155
+        ]
+      },
+      "legFar": {
+        "knee": [
+          113,
+          171
+        ],
+        "foot": [
+          108,
+          206
+        ]
+      },
+      "legNear": {
+        "knee": [
+          111,
+          172
+        ],
+        "foot": [
+          105,
+          207
+        ]
+      },
+      "headOffset": [
+        0,
+        1
+      ],
+      "prop": {
+        "kind": "book",
+        "x": 118,
+        "y": 150,
+        "turn": 0
+      }
+    },
+    "frames": [
+      {
+        "dur": 1400
+      },
+      {
+        "dur": 1400,
+        "headOffset": [
+          0,
+          2
+        ]
+      },
+      {
+        "dur": 1400
+      },
+      {
+        "dur": 140,
+        "prop": {
+          "turn": 1
+        }
+      },
+      {
+        "dur": 140,
+        "prop": {
+          "turn": 2
+        }
+      },
+      {
+        "dur": 140,
+        "prop": {
+          "turn": 3
+        }
+      },
+      {
+        "dur": 1400,
+        "headOffset": [
+          0,
+          2
+        ]
+      }
+    ]
+  },
+  "sleep": {
+    "label": "Sleep",
+    "place": "bed",
+    "screen": "off",
+    "footDir": "up",
+    "headRot": 90,
+    "eyes": "closed",
+    "bounds": {
+      "x": 326,
+      "y": 128,
+      "w": 152,
+      "h": 76
+    },
+    "base": {
+      "neck": [
+        434,
+        172
+      ],
+      "hip": [
+        406,
+        178
+      ],
+      "shoulder": [
+        429,
+        177
+      ],
+      "armFar": {
+        "elbow": [
+          419,
+          180
+        ],
+        "hand": [
+          408,
+          181
+        ]
+      },
+      "armNear": {
+        "elbow": [
+          418,
+          181
+        ],
+        "hand": [
+          407,
+          182
+        ]
+      },
+      "legFar": {
+        "knee": [
+          382,
+          179
+        ],
+        "foot": [
+          352,
+          180
+        ]
+      },
+      "legNear": {
+        "knee": [
+          381,
+          180
+        ],
+        "foot": [
+          351,
+          181
+        ]
+      },
+      "headOffset": [
+        0,
+        0
+      ],
+      "breath": 0
+    },
+    "frames": [
+      {
+        "dur": 1800,
+        "breath": 0
+      },
+      {
+        "dur": 1800,
+        "breath": 1,
+        "shoulder": [
+          429,
+          176
+        ]
+      }
+    ],
+    "capOff": {
+      "hangAt": [
+        467,
+        140
+      ]
+    }
+  },
+  "relax": {
+    "label": "Relax",
+    "place": "bed",
+    "screen": "wallpaper",
+    "footDir": "up",
+    "nearFootDir": "forward",
+    "headRot": 0,
+    "bounds": {
+      "x": 326,
+      "y": 112,
+      "w": 150,
+      "h": 90
+    },
+    "base": {
+      "neck": [
+        437,
+        156
+      ],
+      "hip": [
+        429,
+        182
+      ],
+      "shoulder": [
+        435,
+        160
+      ],
+      "armFar": {
+        "elbow": [
+          431,
+          173
+        ],
+        "hand": [
+          418,
+          165
+        ]
+      },
+      "armNear": {
+        "elbow": [
+          429,
+          174
+        ],
+        "hand": [
+          416,
+          167
+        ]
+      },
+      "legFar": {
+        "knee": [
+          406,
+          180
+        ],
+        "foot": [
+          384,
+          180
+        ]
+      },
+      "legNear": {
+        "knee": [
+          414,
+          165
+        ],
+        "foot": [
+          404,
+          181
+        ]
+      },
+      "headOffset": [
+        0,
+        0
+      ]
+    },
+    "frames": [
+      {
+        "dur": 620
+      },
+      {
+        "dur": 620,
+        "headOffset": [
+          0,
+          1
+        ],
+        "armNear": {
+          "hand": [
+            416,
+            166
+          ]
+        }
+      },
+      {
+        "dur": 620
+      },
+      {
+        "dur": 620,
+        "headOffset": [
+          0,
+          1
+        ],
+        "armNear": {
+          "hand": [
+            416,
+            166
+          ]
+        },
+        "legFar": {
+          "foot": [
+            384,
+            179
+          ]
+        }
+      }
+    ]
+  }
+}

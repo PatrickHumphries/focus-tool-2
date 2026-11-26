@@ -1,0 +1,47 @@
+{
+  "$comment": "Fixed logical coordinate system for the bedroom. All positions are in scene pixels (480x270). Draw order is the order of `layers`; `slot` layers are filled at runtime.",
+  "width": 480,
+  "height": 270,
+  "floorY": 203,
+  "window": { "x": 192, "y": 66, "w": 106, "h": 72 },
+  "layers": [
+    { "id": "sky", "kind": "variant", "group": "window" },
+    { "id": "room-shell", "kind": "static" },
+    { "id": "window-blinds", "kind": "static" },
+    { "id": "decor", "kind": "static" },
+    { "id": "prints", "kind": "variant", "group": "prints" },
+    { "id": "string-lights", "kind": "toggle", "group": "stringLights" },
+    { "id": "rug", "kind": "static" },
+    { "id": "lamp", "kind": "toggle", "group": "lamp" },
+    { "id": "monitor", "kind": "static" },
+    { "id": "screen", "kind": "slot" },
+    { "id": "mug", "kind": "static" },
+    { "id": "desk-back", "kind": "variant", "group": "desk" },
+    { "id": "chair", "kind": "static" },
+    { "id": "bed", "kind": "static" },
+    { "id": "pillow", "kind": "static" },
+    { "id": "quilt-flat", "kind": "variant", "group": "bedding", "when": "notSleeping" },
+    { "id": "character", "kind": "slot" },
+    { "id": "quilt-sleep", "kind": "variant", "group": "bedding", "when": "sleeping" },
+    { "id": "chair-arm", "kind": "static" },
+    { "id": "desk-front", "kind": "variant", "group": "desk" },
+    { "id": "desk-plant", "kind": "static" },
+    { "id": "lamp-rim", "kind": "toggle", "group": "lamp", "blend": "add" },
+    { "id": "ambient", "kind": "slot", "blend": "multiply" },
+    { "id": "window-glow", "kind": "variant", "group": "window", "blend": "add" },
+    { "id": "lamp-glow", "kind": "toggle", "group": "lamp", "blend": "add" },
+    { "id": "string-glow", "kind": "toggle", "group": "stringLights", "blend": "add" },
+    { "id": "screen-glow", "kind": "slot", "blend": "add" },
+    { "id": "hover", "kind": "slot" }
+  ],
+  "hotspots": {
+    "desk": { "label": "Desk", "x": 18, "y": 116, "w": 140, "h": 100 },
+    "bed": { "label": "Bed", "x": 326, "y": 150, "w": 152, "h": 68 }
+  },
+  "lights": {
+    "lamp": { "x": 37, "y": 98 },
+    "screen": { "x": 70, "y": 134 }
+  },
+  "desk": { "topY": 160, "frontY": 164, "x0": 18, "x1": 110 },
+  "screen": { "x": 50, "y": 121, "w": 20, "h": 24 }
+}

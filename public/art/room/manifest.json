@@ -1,0 +1,377 @@
+{
+ "width": 480,
+ "height": 270,
+ "textures": {
+  "sky@sunset": {
+   "file": "sky--sunset.png",
+   "x": 182,
+   "y": 62,
+   "w": 130,
+   "h": 85
+  },
+  "sky@night": {
+   "file": "sky--night.png",
+   "x": 182,
+   "y": 62,
+   "w": 130,
+   "h": 85
+  },
+  "room-shell": {
+   "file": "room-shell.png",
+   "x": 0,
+   "y": 0,
+   "w": 480,
+   "h": 270
+  },
+  "window-blinds": {
+   "file": "window-blinds.png",
+   "x": 187,
+   "y": 58,
+   "w": 116,
+   "h": 69
+  },
+  "decor": {
+   "file": "decor.png",
+   "x": 4,
+   "y": 6,
+   "w": 407,
+   "h": 145
+  },
+  "prints@dusk-peaks": {
+   "file": "prints--dusk-peaks.png",
+   "x": 136,
+   "y": 68,
+   "w": 328,
+   "h": 75
+  },
+  "prints@greenhouse": {
+   "file": "prints--greenhouse.png",
+   "x": 136,
+   "y": 68,
+   "w": 328,
+   "h": 75
+  },
+  "prints@harbor": {
+   "file": "prints--harbor.png",
+   "x": 132,
+   "y": 68,
+   "w": 332,
+   "h": 75
+  },
+  "string-lights@on": {
+   "file": "string-lights--on.png",
+   "x": 71,
+   "y": 7,
+   "w": 401,
+   "h": 28
+  },
+  "string-lights@off": {
+   "file": "string-lights--off.png",
+   "x": 71,
+   "y": 7,
+   "w": 401,
+   "h": 28
+  },
+  "rug": {
+   "file": "rug.png",
+   "x": 145,
+   "y": 214,
+   "w": 191,
+   "h": 38
+  },
+  "floor-tile": {
+   "file": "floor-tile.png",
+   "x": 0,
+   "y": 0,
+   "w": 480,
+   "h": 60
+  },
+  "lamp@on": {
+   "file": "lamp--on.png",
+   "x": 21,
+   "y": 69,
+   "w": 33,
+   "h": 92
+  },
+  "lamp@off": {
+   "file": "lamp--off.png",
+   "x": 21,
+   "y": 69,
+   "w": 33,
+   "h": 92
+  },
+  "monitor": {
+   "file": "monitor.png",
+   "x": 44,
+   "y": 119,
+   "w": 28,
+   "h": 43
+  },
+  "mug": {
+   "file": "mug.png",
+   "x": 74,
+   "y": 151,
+   "w": 12,
+   "h": 10
+  },
+  "desk-back@oak": {
+   "file": "desk-back--oak.png",
+   "x": 16,
+   "y": 159,
+   "w": 100,
+   "h": 54
+  },
+  "desk-front@oak": {
+   "file": "desk-front--oak.png",
+   "x": 17,
+   "y": 163,
+   "w": 95,
+   "h": 47
+  },
+  "desk-back@walnut": {
+   "file": "desk-back--walnut.png",
+   "x": 16,
+   "y": 159,
+   "w": 100,
+   "h": 54
+  },
+  "desk-front@walnut": {
+   "file": "desk-front--walnut.png",
+   "x": 17,
+   "y": 163,
+   "w": 95,
+   "h": 47
+  },
+  "desk-back@birch": {
+   "file": "desk-back--birch.png",
+   "x": 16,
+   "y": 159,
+   "w": 100,
+   "h": 54
+  },
+  "desk-front@birch": {
+   "file": "desk-front--birch.png",
+   "x": 17,
+   "y": 163,
+   "w": 95,
+   "h": 47
+  },
+  "chair": {
+   "file": "chair.png",
+   "x": 112,
+   "y": 133,
+   "w": 46,
+   "h": 84
+  },
+  "chair-arm": {
+   "file": "chair-arm.png",
+   "x": 124,
+   "y": 166,
+   "w": 22,
+   "h": 12
+  },
+  "bed": {
+   "file": "bed.png",
+   "x": 325,
+   "y": 145,
+   "w": 153,
+   "h": 74
+  },
+  "pillow": {
+   "file": "pillow.png",
+   "x": 431,
+   "y": 160,
+   "w": 30,
+   "h": 23
+  },
+  "quilt-flat@lilac-check": {
+   "file": "quilt-flat--lilac-check.png",
+   "x": 326,
+   "y": 176,
+   "w": 116,
+   "h": 32
+  },
+  "quilt-sleep@lilac-check-0": {
+   "file": "quilt-sleep--lilac-check-0.png",
+   "x": 326,
+   "y": 163,
+   "w": 111,
+   "h": 45
+  },
+  "quilt-sleep@lilac-check-1": {
+   "file": "quilt-sleep--lilac-check-1.png",
+   "x": 326,
+   "y": 162,
+   "w": 111,
+   "h": 46
+  },
+  "quilt-flat@sage-stripe": {
+   "file": "quilt-flat--sage-stripe.png",
+   "x": 326,
+   "y": 176,
+   "w": 116,
+   "h": 32
+  },
+  "quilt-sleep@sage-stripe-0": {
+   "file": "quilt-sleep--sage-stripe-0.png",
+   "x": 326,
+   "y": 163,
+   "w": 111,
+   "h": 45
+  },
+  "quilt-sleep@sage-stripe-1": {
+   "file": "quilt-sleep--sage-stripe-1.png",
+   "x": 326,
+   "y": 162,
+   "w": 111,
+   "h": 46
+  },
+  "quilt-flat@ember-patch": {
+   "file": "quilt-flat--ember-patch.png",
+   "x": 326,
+   "y": 176,
+   "w": 116,
+   "h": 32
+  },
+  "quilt-sleep@ember-patch-0": {
+   "file": "quilt-sleep--ember-patch-0.png",
+   "x": 326,
+   "y": 163,
+   "w": 111,
+   "h": 45
+  },
+  "quilt-sleep@ember-patch-1": {
+   "file": "quilt-sleep--ember-patch-1.png",
+   "x": 326,
+   "y": 162,
+   "w": 111,
+   "h": 46
+  },
+  "desk-plant": {
+   "file": "desk-plant.png",
+   "x": 13,
+   "y": 141,
+   "w": 25,
+   "h": 64
+  },
+  "screen@wallpaper": {
+   "file": "screen--wallpaper.png",
+   "x": 50,
+   "y": 121,
+   "w": 20,
+   "h": 24
+  },
+  "screen@off": {
+   "file": "screen--off.png",
+   "x": 50,
+   "y": 121,
+   "w": 20,
+   "h": 24
+  },
+  "screen@code-0": {
+   "file": "screen--code-0.png",
+   "x": 50,
+   "y": 121,
+   "w": 20,
+   "h": 24
+  },
+  "screen@code-1": {
+   "file": "screen--code-1.png",
+   "x": 50,
+   "y": 121,
+   "w": 20,
+   "h": 24
+  },
+  "screen@code-2": {
+   "file": "screen--code-2.png",
+   "x": 50,
+   "y": 121,
+   "w": 20,
+   "h": 24
+  },
+  "screen@code-3": {
+   "file": "screen--code-3.png",
+   "x": 50,
+   "y": 121,
+   "w": 20,
+   "h": 24
+  },
+  "screen@code-4": {
+   "file": "screen--code-4.png",
+   "x": 50,
+   "y": 121,
+   "w": 20,
+   "h": 24
+  },
+  "screen@code-5": {
+   "file": "screen--code-5.png",
+   "x": 50,
+   "y": 121,
+   "w": 20,
+   "h": 24
+  },
+  "lamp-rim@on": {
+   "file": "lamp-rim--on.png",
+   "x": 16,
+   "y": 96,
+   "w": 109,
+   "h": 117
+  },
+  "lamp-glow@on": {
+   "file": "lamp-glow--on.png",
+   "x": 0,
+   "y": 4,
+   "w": 221,
+   "h": 229
+  },
+  "string-glow@on": {
+   "file": "string-glow--on.png",
+   "x": 52,
+   "y": 0,
+   "w": 427,
+   "h": 61
+  },
+  "window-glow@sunset": {
+   "file": "window-glow--sunset.png",
+   "x": 152,
+   "y": 44,
+   "w": 189,
+   "h": 204
+  },
+  "window-glow@night": {
+   "file": "window-glow--night.png",
+   "x": 152,
+   "y": 44,
+   "w": 189,
+   "h": 204
+  },
+  "ambient": {
+   "file": "ambient.png",
+   "x": 0,
+   "y": 0,
+   "w": 480,
+   "h": 270
+  },
+  "screen-glow": {
+   "file": "screen-glow.png",
+   "x": 44,
+   "y": 106,
+   "w": 81,
+   "h": 57
+  },
+  "hover-desk": {
+   "file": "hover-desk.png",
+   "x": 16,
+   "y": 68,
+   "w": 143,
+   "h": 147
+  },
+  "hover-bed": {
+   "file": "hover-bed.png",
+   "x": 324,
+   "y": 144,
+   "w": 155,
+   "h": 73
+  }
+ }
+}

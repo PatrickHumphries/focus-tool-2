@@ -1,0 +1,49 @@
+{
+  "$comment": "Room appearance options. Each variant id maps to generated textures named <layer>@<variant>.png. Colour ramps run dark -> light.",
+  "bedding": [
+    {
+      "id": "lilac-check",
+      "label": "Lilac check",
+      "pattern": "check",
+      "colors": { "outline": "#2a1d3d", "dark": "#5a4a86", "mid": "#8a78b4", "light": "#c4b2dc", "pale": "#ebdff0" }
+    },
+    {
+      "id": "sage-stripe",
+      "label": "Sage stripe",
+      "pattern": "stripe",
+      "colors": { "outline": "#1d2a24", "dark": "#3f6450", "mid": "#6d9478", "light": "#a9c8a4", "pale": "#e6eedb" }
+    },
+    {
+      "id": "ember-patch",
+      "label": "Ember patchwork",
+      "pattern": "patch",
+      "colors": { "outline": "#2d1614", "dark": "#7c3426", "mid": "#b8573a", "light": "#e09358", "pale": "#f4d9a6" }
+    }
+  ],
+  "desk": [
+    {
+      "id": "oak",
+      "label": "Honey oak",
+      "colors": { "outline": "#2a160e", "dark": "#5e341c", "mid": "#8e542e", "light": "#b8784a", "pale": "#d8a06c" }
+    },
+    {
+      "id": "walnut",
+      "label": "Dark walnut",
+      "colors": { "outline": "#1a0d0a", "dark": "#3a1e16", "mid": "#57301f", "light": "#7a4a30", "pale": "#9a6648" }
+    },
+    {
+      "id": "birch",
+      "label": "Painted birch",
+      "colors": { "outline": "#2a2633", "dark": "#7b7488", "mid": "#aaa3b6", "light": "#d4cedc", "pale": "#efeaf2" }
+    }
+  ],
+  "prints": [
+    { "id": "dusk-peaks", "label": "Dusk peaks" },
+    { "id": "greenhouse", "label": "Greenhouse" },
+    { "id": "harbor", "label": "Harbor nights" }
+  ],
+  "window": [
+    { "id": "sunset", "label": "Sunset", "ambient": "#e9e2f2", "ambientLampOff": "#bdb2d4" },
+    { "id": "night", "label": "Night", "ambient": "#a09cc6", "ambientLampOff": "#7e7cae" }
+  ]
+}

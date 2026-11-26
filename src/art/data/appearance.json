@@ -1,0 +1,73 @@
+{
+  "$comment": "Character customisation options. Ramps are [outline, shadow, base, light]. Hair styles and accessories are drawn by src/art/character/head.ts using the shared head grid.",
+  "skin": [
+    { "id": "porcelain", "label": "Porcelain", "ramp": ["#5a3036", "#dba08c", "#f2c8b0", "#fde2cf"] },
+    { "id": "peach", "label": "Peach", "ramp": ["#55302a", "#cf8e6a", "#e8ad86", "#f7c8a2"] },
+    { "id": "tan", "label": "Tan", "ramp": ["#4a2a1e", "#ad6c45", "#c9895a", "#e0a676"] },
+    { "id": "olive", "label": "Olive", "ramp": ["#3c2418", "#94603a", "#b27a4c", "#cc9563"] },
+    { "id": "brown", "label": "Brown", "ramp": ["#2c180f", "#74412a", "#915734", "#ad7148"] },
+    { "id": "deep", "label": "Deep", "ramp": ["#1c0f0a", "#4a2818", "#643822", "#7f4e33"] }
+  ],
+  "hairStyle": [
+    { "id": "short", "label": "Short crop" },
+    { "id": "curly", "label": "Curls" },
+    { "id": "long", "label": "Long" },
+    { "id": "bun", "label": "Bun" },
+    { "id": "buzz", "label": "Buzz" }
+  ],
+  "hairColor": [
+    { "id": "black", "label": "Black", "ramp": ["#0e0b12", "#1d1820", "#2e2733", "#4a4150"] },
+    { "id": "brown", "label": "Brown", "ramp": ["#1a0e08", "#3a2214", "#5a3620", "#7c5032"] },
+    { "id": "auburn", "label": "Auburn", "ramp": ["#2a0e08", "#6a2a16", "#9a4222", "#c4663a"] },
+    { "id": "blonde", "label": "Blonde", "ramp": ["#4a3418", "#a07a3a", "#d0a858", "#ecd08a"] },
+    { "id": "silver", "label": "Silver", "ramp": ["#3a3640", "#8a8494", "#b8b2c0", "#e2dee8"] },
+    { "id": "lilac", "label": "Lilac", "ramp": ["#2e2040", "#6a52a0", "#9a82cc", "#c8b4ec"] }
+  ],
+  "top": [
+    { "id": "hoodie", "label": "Hoodie" },
+    { "id": "tee", "label": "T-shirt" },
+    { "id": "sweater", "label": "Striped sweater" },
+    { "id": "flannel", "label": "Flannel shirt" }
+  ],
+  "topColor": [
+    { "id": "charcoal", "label": "Charcoal", "ramp": ["#121018", "#24202e", "#383344", "#524c60"] },
+    { "id": "plum", "label": "Plum", "ramp": ["#1e0e1e", "#4a2248", "#6c3466", "#8e4c86"] },
+    { "id": "forest", "label": "Forest", "ramp": ["#0c1a10", "#1f3e28", "#2f5a38", "#467a4c"] },
+    { "id": "mustard", "label": "Mustard", "ramp": ["#2e1e08", "#8a6420", "#b88a30", "#d8ac4c"] },
+    { "id": "navy", "label": "Navy", "ramp": ["#0a0e1e", "#1c2a4e", "#2c3e6e", "#46598e"] },
+    { "id": "cream", "label": "Cream", "ramp": ["#3a3028", "#b8a890", "#dccdb4", "#f2e8d4"] }
+  ],
+  "bottom": [
+    { "id": "jeans", "label": "Jeans" },
+    { "id": "joggers", "label": "Joggers" },
+    { "id": "shorts", "label": "Shorts" }
+  ],
+  "bottomColor": [
+    { "id": "denim", "label": "Denim", "ramp": ["#101828", "#2c4268", "#3e5a8a", "#5a78a8"] },
+    { "id": "khaki", "label": "Khaki", "ramp": ["#2a2010", "#8a6e40", "#b0905a", "#ccae78"] },
+    { "id": "charcoal", "label": "Charcoal", "ramp": ["#101014", "#2a2a32", "#3e3e48", "#585864"] },
+    { "id": "olive", "label": "Olive", "ramp": ["#141808", "#3e4a20", "#56662e", "#728444"] }
+  ],
+  "capColor": [
+    { "id": "cream", "label": "Cream", "ramp": ["#3a3030", "#b8aca4", "#dcd2ca", "#f4eee8"] },
+    { "id": "navy", "label": "Navy", "ramp": ["#0a0e1e", "#1c2a4e", "#2e4274", "#4a5e96"] },
+    { "id": "tomato", "label": "Tomato", "ramp": ["#2a0a08", "#8a2a20", "#b8402e", "#da6448"] },
+    { "id": "sage", "label": "Sage", "ramp": ["#141e14", "#4a6448", "#6a8a66", "#90b08a"] }
+  ],
+  "headphonesColor": [
+    { "id": "graphite", "label": "Graphite", "ramp": ["#0c0c10", "#26262e", "#3c3c48", "#5c5c6c"] },
+    { "id": "cream", "label": "Cream", "ramp": ["#3a3030", "#b4a89e", "#d8cec4", "#f2ece4"] },
+    { "id": "lilac", "label": "Lilac", "ramp": ["#201830", "#5a4888", "#8470b4", "#ae9ad8"] }
+  ],
+  "glasses": [
+    { "id": "none", "label": "None" },
+    { "id": "round", "label": "Round" },
+    { "id": "square", "label": "Square" }
+  ],
+  "facialHair": [
+    { "id": "none", "label": "None" },
+    { "id": "stubble", "label": "Stubble" },
+    { "id": "mustache", "label": "Mustache" },
+    { "id": "beard", "label": "Full beard" }
+  ]
+}

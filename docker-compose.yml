@@ -1,0 +1,15 @@
+# Alternative to `npm run db:local`: PostgreSQL in Docker.
+# Use DATABASE_URL=postgres://lamplit:lamplit@localhost:5432/lamplit
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: lamplit
+      POSTGRES_PASSWORD: lamplit
+      POSTGRES_DB: lamplit
+    ports:
+      - "5432:5432"
+    volumes:
+      - lamplit-pg:/var/lib/postgresql/data
+volumes:
+  lamplit-pg:
